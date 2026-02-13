@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DUBU - Find Partner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Find Your Partner</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="findpartner.html">Find Partner</a>
+        <a href="createprofile.html">Create Profile</a>
+        <a href="subscriptions.html">Subscriptions</a>
+    </nav>
+    <main>
+        <div class="filters">
+            <label>Age: <input type="number" id="ageMin" placeholder="Min"> - <input type="number" id="ageMax" placeholder="Max"></label>
+            <label>Location: <input type="text" id="location" placeholder="City"></label>
+            <button onclick="filterProfiles()">Filter</button>
+        </div>
+        <div id="profiles"></div>
+    </main>
+    <footer>
+        <p>&copy; 2026 DUBU Dating. All rights reserved.</p>
+        <a href="contact.html">Contact Us</a> | <a href="createprofile.html">Create Profile</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
